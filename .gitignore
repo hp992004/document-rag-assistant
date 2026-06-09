@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Environment variables
+.env
+
+# Vector databases
+vector_db/
+faiss_index/
+
+# Uploaded files
+uploads/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
